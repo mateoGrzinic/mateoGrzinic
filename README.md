@@ -18,7 +18,7 @@ Currently on an **Erasmus+ exchange at the University of Castilla-La Mancha (UCL
 ### 🚗 DriveDeal – car marketplace (team project, UCLM 2026)
 Full-stack web shop built with **Next.js, TypeScript and MongoDB**.  
 REST API with JWT authentication and per-user authorization, shopping cart, orders, server-side rendered pages and Postman API tests.  
-→ [Repository](https://github.com/mateoGrzinic/Practice-3)
+→ [Repository](https://github.com/Ingeneria-Web-and-Services/Practice-4))
 
 ### ⚽ Barca – sports team management app (team project, UCLM 2026, in progress)
 Web application in **C# / .NET** with Entity Framework and SQL Server, developed in sprints using **Scrum**.  
@@ -35,4 +35,4 @@ Android application in **Kotlin** for tracking exercises and workouts, with user
 
 ## 📫 Contact
 📧 mateo.grzinic@gmail.com  
-💼 [LinkedIn](https://www.linkedin.com/in/mateo-gr%C5%BEini%C4%87-557839321/)
+💼 [LinkedIn](https://www.linkedin.com/in/mateo-grzinic/)
